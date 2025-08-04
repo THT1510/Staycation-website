@@ -1,0 +1,1722 @@
+/* Reset body and html margins/padding */
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden;
+}
+
+/* Hide viewing mode banner on home page */
+.bg-white.text-dark.text-center.py-1.border-bottom {
+    display: none !important;
+}
+
+/* Hide flash messages container on home page */
+.container.mt-3 {
+    display: none !important;
+}
+
+/* Navbar Override for Home Page - Highest specificity */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary {
+    background: transparent !important;
+    transition: all 0.3s ease;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1050;
+    padding: 1rem 2rem; /* Tăng padding để logo và các phần tử có không gian */
+    margin: 0;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1) !important; /* Bóng mờ nhẹ như main.css */
+}
+
+/* Navbar styling adjustments */
+.navbar .navbar-nav.me-auto {
+    flex-grow: 0; /* Don't let left nav items take up extra space */
+}
+
+.navbar .navbar-nav.align-items-center {
+    margin-left: auto; /* Push right nav items to the right */
+}
+
+/* Adjust navbar brand positioning */
+.navbar .navbar-brand {
+    margin-right: 2rem;
+    margin-left: 0;
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+/* Adjust navbar container */
+.navbar .container {
+    max-width: none; /* Allow full width */
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2rem; /* Consistent with main container padding */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Navbar khi scroll - Home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled {
+    background: linear-gradient(135deg, rgba(158, 214, 73, 0.95), rgba(139, 184, 65, 0.95)) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.15) !important; /* Bóng đậm hơn khi scroll */
+    padding: 0.5rem 0;
+}
+
+/* Force white color for home page navbar - Highest specificity */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link {
+    color: white !important;
+    font-weight: 500;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .navbar-brand .brand-text {
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    line-height: 1;
+    vertical-align: middle;
+}
+
+/* Dynamic text color based on image brightness */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.navbar-light-text .nav-link {
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.navbar-light-text .navbar-brand .brand-text {
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.navbar-dark-text .nav-link {
+    color: #333 !important;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.navbar-dark-text .navbar-brand .brand-text {
+    color: #333 !important;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+/* Logo styling */
+.navbar .navbar-brand img {
+    filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.3));
+    vertical-align: middle; /* Align image to middle */
+}
+
+/* Language toggle button for home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary #languageToggle {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    color: white !important;
+    backdrop-filter: blur(5px);
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary #languageToggle:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary #languageToggle span {
+    color: white !important;
+    font-weight: 600;
+}
+
+/* User dropdown styling for home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .dropdown-toggle {
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Avatar styling for home page navbar */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link img.rounded-circle {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    transition: all 0.3s ease;
+    position: relative !important;
+    z-index: 1051 !important; /* Higher than navbar z-index */
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link img.rounded-circle:hover {
+    border: none !important;
+    box-shadow: none !important;
+    transform: scale(1.05);
+}
+
+/* Avatar styling when navbar is scrolled on home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-link img.rounded-circle {
+    border: none !important;
+    box-shadow: none !important;
+    position: relative !important;
+    z-index: 1051 !important; /* Higher than navbar z-index */
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-link img.rounded-circle:hover {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Ensure dropdown toggle has proper z-index */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link.dropdown-toggle {
+    position: relative !important;
+    z-index: 1051 !important;
+}
+
+/* Remove all background and styling from user dropdown toggle on home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-item.dropdown .nav-link.dropdown-toggle {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0.5rem 0.75rem !important;
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: row !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-item.dropdown .nav-link.dropdown-toggle:hover {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-item.dropdown .nav-link.dropdown-toggle:focus {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* When navbar is scrolled on home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-item.dropdown .nav-link.dropdown-toggle {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: row !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-item.dropdown .nav-link.dropdown-toggle:hover {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-item.dropdown .nav-link.dropdown-toggle:focus {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Change dropdown arrow to hamburger menu for user dropdown on home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-item.dropdown .nav-link.dropdown-toggle::after {
+    display: none !important; /* Hide default Bootstrap arrow */
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-item.dropdown .nav-link.dropdown-toggle::before {
+    display: none !important;
+}
+
+/* When navbar is scrolled */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-item.dropdown .nav-link.dropdown-toggle::after {
+    display: none !important; /* Hide default Bootstrap arrow */
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-item.dropdown .nav-link.dropdown-toggle::before {
+    display: none !important;
+}
+
+/* Override main container for full width hero */
+main.container {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Hero Section Compact Styles - Like Traveloka */
+.hero-section-fullwidth {
+    background-image: url('/static/data/system/hero-bg.jpg');
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 60vh;
+    max-height: 500px;
+    display: flex;
+    align-items: flex-start;
+    color: white;
+    width: 100vw;
+    margin: 0;
+    padding: 120px 0 40px 0;
+    top: 0;
+    left: 0;
+}
+
+.hero-section-fullwidth::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(61, 61, 61, 0.315);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    height: auto;
+    text-align: left;
+    margin-top: 2rem;
+    margin-left: 2rem; /* Align with container padding instead of negative margin */
+    max-width: 50%; /* Prevent text from stretching too wide */
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0.8rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    line-height: 1.2;
+    color: #ffffff;
+    position: relative;
+    right: 90px;
+    z-index: 3;
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    opacity: 0.95;
+    color: #ffffff;
+    position: relative;
+    right: 90px;
+    z-index: 3;
+}
+
+/* Search Form Wrapper */
+.search-form-wrapper {
+    position: relative;
+    z-index: 10;
+    margin-top: -60px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    padding: 0 2rem;
+    width: 100%;
+    max-width: none; /* Allow full width */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Search Form Styles */
+.search-form {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    position: relative;
+}
+
+/* Form input styling */
+.search-form input,
+.search-form select,
+.search-form .guest-display,
+.search-form input[type="date"],
+.search-form input[type="time"] {
+    width: 100%;
+    height: 46px;
+    padding: 0 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #333;
+    background: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.search-form input:hover,
+.search-form select:hover,
+.search-form .guest-display:hover,
+.search-form input[type="date"]:hover,
+.search-form input[type="time"]:hover {
+    border-color: #b2e254;
+    box-shadow: 0 0 0 2px rgba(178, 226, 84, 0.1);
+}
+
+.search-form input:focus,
+.search-form select:focus,
+.search-form .guest-display:focus,
+.search-form input[type="date"]:focus,
+.search-form input[type="time"]:focus {
+    outline: none;
+    border-color: #b2e254;
+    box-shadow: 0 0 0 2px rgba(178, 226, 84, 0.2);
+}
+
+/* Style for date and time inputs */
+.search-form input[type="date"],
+.search-form input[type="time"] {
+    position: relative;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* Custom calendar and clock icon styles */
+.search-form input[type="date"]::-webkit-calendar-picker-indicator,
+.search-form input[type="time"]::-webkit-calendar-picker-indicator {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.search-form input[type="date"]::-webkit-calendar-picker-indicator:hover,
+.search-form input[type="time"]::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+
+/* Guest selector specific styles */
+.guest-display {
+    cursor: pointer;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0 0.75rem;
+    height: 46px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    min-width: 180px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.guest-display:hover {
+    border-color: #8bc34a;
+    box-shadow: 0 0 0 2px rgba(139, 195, 74, 0.1);
+}
+
+/* Remove default browser outline */
+.search-form input:focus-visible,
+.search-form select:focus-visible,
+.search-form .guest-display:focus-visible,
+.search-form input[type="date"]:focus-visible,
+.search-form input[type="time"]:focus-visible {
+    outline: none;
+}
+
+/* Placeholder styling */
+.search-form input::placeholder,
+.search-form select::placeholder {
+    color: #999;
+}
+
+.search-form .row {
+    display: flex !important;
+    align-items: end !important;
+    margin: 0 auto;
+    max-width: 1400px;
+    flex-wrap: nowrap !important;
+    gap: 0.75rem;
+    width: 100%;
+}
+
+/* Specific styling for hourly form only */
+.search-form.hourly-form .row {
+    gap: 1rem !important;
+}
+
+.search-form.hourly-form .col-xxl-4 {
+    margin-right: 0.3rem;
+    min-width: 210px !important;
+}
+
+.search-form.hourly-form .col-xxl-3 {
+    margin-right: 0.3rem;
+    min-width: 160px !important;
+}
+
+/* Custom DateTime Selector for Hourly Booking */
+.datetime-selector-hourly {
+    position: relative;
+}
+
+.datetime-display {
+    cursor: pointer;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.datetime-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    z-index: 1000;
+    padding: 12px;
+    display: none;
+    min-width: 300px;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.datetime-dropdown.show {
+    display: block;
+}
+
+/* Step Progress */
+.step-progress {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding: 0 16px;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+
+.step.active {
+    opacity: 1;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #ddd;
+    color: #666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    transition: all 0.3s;
+}
+
+.step.active .step-number {
+    background: #8bc34a;
+    color: white;
+}
+
+.step-label {
+    font-size: 11px;
+    color: #666;
+    font-weight: 500;
+}
+
+.step.active .step-label {
+    color: #8bc34a;
+}
+
+/* Step Content */
+.step-content {
+    display: none;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.step-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Calendar Section */
+.calendar-section {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.calendar-nav {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #666;
+}
+
+.calendar-nav:hover {
+    background-color: #f0f0f0;
+}
+
+.calendar-title {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.calendar-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+    margin-bottom: 8px;
+}
+
+.calendar-weekdays span {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    color: #666;
+    padding: 6px 0;
+}
+
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+}
+
+.calendar-day {
+    text-align: center;
+    padding: 6px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 13px;
+    border: none;
+    background: none;
+    transition: all 0.2s;
+    min-height: 32px;
+}
+
+.calendar-day:hover {
+    background-color: #f0f8ff;
+}
+
+.calendar-day.selected {
+    background-color: #8bc34a;
+    color: white;
+}
+
+.calendar-day.disabled {
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+.calendar-day.other-month {
+    color: #ccc;
+}
+
+/* Time and Duration Section */
+.time-duration-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.time-section, .duration-section {
+    min-width: 0; /* Allow shrinking */
+}
+
+.time-section h4, .duration-section h4 {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin-bottom: 10px;
+    max-height: 140px;
+    overflow-y: auto;
+}
+
+.duration-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+/* Compact Grids for Steps */
+.time-grid-compact {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.duration-grid-compact {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+/* Step Actions */
+.step-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.btn-back, .btn-next {
+    padding: 8px 16px;
+    border: 1px solid #8bc34a;
+    border-radius: 4px;
+    background: white;
+    color: #8bc34a;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-back:hover, .btn-next:hover {
+    background: #8bc34a;
+    color: white;
+}
+
+.btn-next {
+    background: #8bc34a;
+    color: white;
+}
+
+.btn-next:hover {
+    background: #7cb342;
+}
+
+.time-slot, .duration-slot {
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    font-size: 13px;
+    text-align: center;
+    transition: all 0.2s;
+    min-height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.time-slot:hover, .duration-slot:hover {
+    border-color: #8bc34a;
+    background-color: #f0f8ff;
+}
+
+.time-slot.active, .duration-slot.active {
+    background-color: #8bc34a;
+    color: white;
+    border-color: #8bc34a;
+}
+
+/* Apply Button */
+.datetime-actions {
+    text-align: center;
+    margin-top: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+}
+
+.btn-apply {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 13px;
+}
+
+.btn-apply:hover {
+    background-color: #218838;
+}
+
+/* Ensure labels are visible in hourly form */
+.search-form.hourly-form .form-label {
+    font-size: 0.72rem !important;
+    color: #777 !important;
+    margin-bottom: 0.4rem !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+    white-space: nowrap;
+    overflow: visible !important;
+}
+
+/* Make guest dropdown smaller in hourly form - like daily form */
+.search-form.hourly-form .guest-dropdown {
+    min-width: 220px !important;
+    width: 220px !important;
+    max-width: 220px !important;
+    left: auto !important;
+    right: 0 !important;
+    padding: 0.5rem !important;
+    font-size: 0.8rem;
+}
+
+.search-form.hourly-form .guest-row {
+    padding: 0.5rem 0 !important;
+}
+
+.search-form.hourly-form .guest-info {
+    font-size: 0.85rem !important;
+}
+
+.search-form.hourly-form .btn-decrease,
+.search-form.hourly-form .btn-increase {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 1rem !important;
+}
+
+.search-form.hourly-form .guest-count {
+    font-size: 0.9rem !important;
+    min-width: 18px;
+}
+
+
+
+/* Ensure hourly form has better spacing on larger screens */
+@media (min-width: 1400px) {
+    .search-form.hourly-form .row {
+        gap: 1.2rem !important;
+    }
+    
+    .search-form.hourly-form .col-xxl-4 {
+        min-width: 240px !important;
+        margin-right: 0.4rem;
+    }
+    
+    .search-form.hourly-form .col-xxl-3 {
+        min-width: 180px !important;
+        margin-right: 0.4rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .search-form.hourly-form .row {
+        gap: 0.8rem !important;
+    }
+    
+    .search-form.hourly-form .col-xxl-4 {
+        min-width: 190px !important;
+        margin-right: 0.2rem;
+    }
+    
+    .search-form.hourly-form .col-xxl-3 {
+        min-width: 140px !important;
+        margin-right: 0.2rem;
+    }
+    
+    .datetime-dropdown {
+        min-width: 280px !important;
+        max-height: 450px !important;
+        padding: 12px !important;
+    }
+    
+    .time-duration-section {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .time-grid {
+        grid-template-columns: repeat(4, 1fr);
+        max-height: 120px;
+    }
+    
+    .duration-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Search form specific column styles */
+.search-form .col-xxl-1 {
+    flex: 0 0 auto !important;
+    min-width: 85px;
+    max-width: 105px !important;
+}
+
+.search-form .col-xxl-2 {
+    flex: 1 1 auto !important;
+    min-width: 140px;
+    max-width: none !important;
+}
+
+.search-form .col-xxl-3 {
+    flex: 1 1 auto !important;
+    min-width: 190px;
+    max-width: none !important;
+}
+
+.search-form .col-xxl-4 {
+    flex: 2 1 auto !important;
+    min-width: 230px;
+    max-width: none !important;
+}
+
+/* Override Bootstrap g-2 gap */
+.search-form .row.g-2 {
+    --bs-gutter-x: 0 !important;
+    --bs-gutter-y: 0 !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+}
+
+.search-form .row.g-2 > * {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+}
+
+/* Search Button */
+.search-btn {
+    height: 46px;
+    width: 100%;
+    background: #b2e254;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+.search-btn:hover {
+    background: #9ed649;
+    color: white !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(178, 226, 84, 0.3);
+}
+
+/* Form Labels - Compact mode */
+.search-form .form-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #888;
+    margin-bottom: 0.3rem;
+    display: block;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    opacity: 0.9;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Option to hide labels completely - uncomment if needed */
+/*
+.search-form .form-label {
+    display: none;
+}
+*/
+
+/* Featured Section Styles */
+.featured-section {
+    padding: 2rem 0;
+    background: #f8f9fa;
+    margin-top: 20px;
+}
+
+.featured-section .container {
+    max-width: none !important; /* Full width to match global container changes */
+    padding: 0 2rem !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+}
+
+/* Section Header Styles */
+.section-header {
+    margin-bottom: 2.5rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+}
+
+.section-title-wrapper {
+    flex: 1;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333333; /* Đổi màu chữ thành màu tối */
+    margin-bottom: 0.5rem !important;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #666666 !important; /* Đổi màu chữ thành màu tối hơn */
+    font-weight: 400;
+    margin-bottom: 0 !important;
+}
+
+.section-action {
+    flex-shrink: 0;
+    margin-left: 2rem;
+}
+
+/* Homestay Card Styles */
+.homestay-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background: white;
+    min-height: 300px; /* Ensure consistent height for 5-column layout */
+}
+
+.homestay-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-container {
+    position: relative;
+    overflow: hidden;
+    height: 160px; /* Reduced height for 5-column layout */
+}
+
+.card-img-container img {
+    transition: transform 0.3s ease;
+    height: 100%;
+    object-fit: cover;
+}
+
+.homestay-card:hover .card-img-container img {
+    transform: scale(1.05);
+}
+
+/* Price badge removed - now using bottom price display */
+
+/* Location info styles moved to card-specific section */
+
+/* Rating stars styles moved to card-specific section */
+
+/* Card Body Styles */
+.homestay-card .card-body {
+    padding: 0.875rem; /* Reduced padding for 5-column layout */
+}
+
+.homestay-card .card-title {
+    font-size: 0.9rem; /* Reduced for 5-column layout */
+    color: #333;
+    font-weight: 600;
+    flex: 1;
+    margin-right: 0.5rem;
+    line-height: 1.2; /* Tighter line height */
+}
+
+.homestay-card .rating-section {
+    font-size: 0.85rem;
+}
+
+.homestay-card .rating-section i {
+    font-size: 0.8rem;
+}
+
+.homestay-card .location-info {
+    font-size: 0.8rem; /* Smaller for 5-column layout */
+}
+
+.homestay-card .price-info {
+    font-size: 0.9rem;
+}
+
+.homestay-card .btn-outline-primary {
+    border-radius: 6px;
+    font-size: 0.8rem; /* Smaller for 5-column layout */
+    padding: 0.35rem 0.7rem; /* Reduced padding */
+    font-weight: 500;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Button Styles */
+.btn-view-all {
+    background: linear-gradient(135deg, #b2e254, #9ed649);
+    border: none;
+    color: white;
+    padding: 0.5rem 1.8rem; /* Tăng padding để nút to hơn */
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1rem; /* Tăng font size */
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(178, 226, 84, 0.3);
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap; /* Đảm bảo text không bị xuống dòng */
+    min-width: 160px; /* Đặt chiều rộng tối thiểu */
+    display: inline-flex; /* Sử dụng inline-flex để căn chỉnh tốt hơn */
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-view-all::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn-view-all:hover {
+    background: linear-gradient(135deg, #9ed649, #8bc34a);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(178, 226, 84, 0.4);
+    text-decoration: none;
+}
+
+.btn-view-all:hover::before {
+    left: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .search-form {
+        padding: 1.5rem;
+    }
+    
+    .search-form .row {
+        gap: 0.6rem;
+    }
+}
+
+@media (min-width: 1400px) {
+    .search-form .row {
+        gap: 1rem;
+    }
+    
+    .search-form .col-xxl-1 {
+        min-width: 95px;
+        max-width: 110px !important;
+    }
+    .search-form .col-xxl-2 {
+        min-width: 150px;
+    }
+    .search-form .col-xxl-3 {
+        min-width: 200px;
+    }
+    .search-form .col-xxl-4 {
+        min-width: 250px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .search-form .col-xxl-1 {
+        min-width: 75px;
+        max-width: 90px !important;
+    }
+    .search-form .col-xxl-2 {
+        min-width: 110px;
+    }
+    .search-form .col-xxl-3 {
+        min-width: 150px;
+    }
+    .search-form .col-xxl-4 {
+        min-width: 180px;
+    }
+}
+
+@media (max-width: 992px) {
+    .search-form {
+        padding: 1rem;
+    }
+    
+    .search-form .row {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+    
+    .search-form .col-xxl-1,
+    .search-form .col-xxl-2,
+    .search-form .col-xxl-3,
+    .search-form .col-xxl-4 {
+        flex: 1 1 calc(50% - 0.375rem);
+        min-width: 120px;
+    }
+    
+    .search-form .col-xxl-1 {
+        flex: 1 1 calc(25% - 0.375rem);
+        min-width: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+        
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-content {
+        text-align: left; /* Keep left alignment on mobile */
+        align-items: flex-start; /* Keep left alignment */
+        margin-left: 1rem; /* Reduce margin on mobile */
+        max-width: 80%; /* Allow more width on mobile */
+    }
+    
+    .search-form-wrapper {
+        padding: 0 15px; /* Increase padding for mobile */
+        margin-top: -40px; /* Điều chỉnh overlap cho mobile */
+        margin-bottom: 15px; /* Giảm margin-bottom trên mobile */
+    }
+    
+    .search-form {
+        padding: 1rem;
+    }
+    
+    .search-form .row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .search-form .col-xxl-1,
+    .search-form .col-xxl-2,
+    .search-form .col-xxl-4 {
+        flex: 1 1 100%;
+        min-width: auto;
+    }
+    
+    .search-form .form-control,
+    .search-form .form-select,
+    .search-btn {
+        height: 44px;
+    }
+    
+    /* DateTime Dropdown Mobile Styles */
+    .datetime-dropdown {
+        min-width: 260px !important;
+        max-height: 400px !important;
+        padding: 10px !important;
+    }
+    
+    .time-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+        max-height: 100px !important;
+    }
+    
+    .duration-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+    
+    .step-progress {
+        margin-bottom: 12px !important;
+        padding: 0 12px !important;
+    }
+    
+    .time-slot, .duration-slot {
+        font-size: 12px !important;
+        min-height: 30px !important;
+        padding: 5px !important;
+    }
+    
+    /* Section Header Mobile Styles */
+    .section-header {
+        margin-bottom: 2rem !important;
+        padding-right: 0; /* Bỏ padding-right trên mobile */
+    }
+    
+    .section-title {
+        font-size: 2rem;
+        text-align: center;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        text-align: center;
+    }
+    
+    .section-title-wrapper {
+        text-align: center !important;
+        margin-bottom: 1.5rem !important;
+    }
+    
+    .section-action {
+        margin-right: 0; /* Bỏ margin-right trên mobile */
+        margin-top: 0; /* Bỏ margin-top trên mobile */
+        display: flex;
+        justify-content: center; /* Căn giữa nút trên mobile */
+    }
+    
+    .btn-view-all {
+        padding: 0.7rem 1.5rem; /* Giảm padding trên mobile */
+        font-size: 0.95rem; /* Giảm font size trên mobile */
+        min-width: 150px; /* Giảm min-width trên mobile */
+    }
+    
+    .featured-section {
+        padding: 2rem 0; /* Giảm padding trên mobile */
+        margin-top: 5px; /* Giảm margin-top trên mobile */
+    }
+    
+    /* Remove the negative margin that was compensating for old container constraints */
+    .featured-section .container {
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-content {
+        text-align: left; /* Keep left alignment on small mobile */
+        margin-left: 1rem; /* Consistent margin on small mobile */
+        max-width: 90%; /* Allow even more width on small mobile */
+    }
+    
+    .search-form-wrapper {
+        margin-top: -40px; /* Further adjust for small mobile */
+    }
+    
+    .search-form {
+        padding: 1rem;
+    }
+    
+    /* DateTime Dropdown Extra Small Mobile Styles */
+    .datetime-dropdown {
+        min-width: 240px !important;
+        max-height: 350px !important;
+        padding: 8px !important;
+    }
+    
+    .time-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        max-height: 80px !important;
+    }
+    
+    .duration-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+    
+    .step-progress {
+        margin-bottom: 10px !important;
+        padding: 0 10px !important;
+    }
+    
+    .step-number {
+        width: 24px !important;
+        height: 24px !important;
+        font-size: 10px !important;
+    }
+    
+    .step-label {
+        font-size: 10px !important;
+    }
+    
+    .time-slot, .duration-slot {
+        font-size: 11px !important;
+        min-height: 28px !important;
+        padding: 4px !important;
+    }
+}
+
+/* Animation Effects */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeInUp 1s ease-out;
+}
+
+.search-form {
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+.homestay-card {
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+.homestay-card:nth-child(1) { animation-delay: 0.1s; }
+.homestay-card:nth-child(2) { animation-delay: 0.2s; }
+.homestay-card:nth-child(3) { animation-delay: 0.3s; }
+.homestay-card:nth-child(4) { animation-delay: 0.4s; }
+.homestay-card:nth-child(5) { animation-delay: 0.5s; }
+.homestay-card:nth-child(6) { animation-delay: 0.6s; }
+
+/* Guest Selector Styles */
+.guest-selector {
+    position: relative;
+}
+
+.guest-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1050; /* Increase z-index to be above navbar */
+    padding: 1rem;
+    display: none;
+    min-width: 280px;
+    margin-top: 4px;
+    color: #333; /* Ensure text is dark */
+}
+
+/* Override for hourly form dropdown with higher specificity */
+.search-form.hourly-form .col-xxl-4 {
+    position: relative !important;
+}
+
+.search-form.hourly-form .col-xxl-4 .guest-dropdown {
+    min-width: 200px !important;
+    width: 200px !important;
+    max-width: 200px !important;
+    left: auto !important;
+    right: 0 !important;
+}
+
+.guest-dropdown * {
+    color: #333333 !important; /* Force all text inside to be dark */
+}
+
+.guest-dropdown.show {
+    display: block;
+}
+
+.guest-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.guest-row:last-of-type {
+    border-bottom: none;
+}
+
+.guest-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.guest-info i {
+    font-size: 1.1rem;
+}
+
+.guest-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn-decrease,
+.btn-increase {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #333 !important; /* Ensure button text is dark */
+}
+
+.btn-decrease:hover,
+.btn-increase:hover {
+    background: #f8f9fa;
+    border-color: #8bc34a;
+}
+
+.btn-decrease:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.guest-count {
+    font-size: 1rem;
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+}
+
+
+
+/* User dropdown container styling for home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link.user-dropdown-container {
+    background: transparent !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 25px !important;
+    padding: 4px 12px !important;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    transition: all 0.3s ease;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link.user-dropdown-container:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* When navbar is scrolled on home page */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-link.user-dropdown-container {
+    background: transparent !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .nav-link.user-dropdown-container:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Auth buttons container */
+.auth-buttons-container {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    transition: all 0.3s ease;
+}
+
+/* Auth links styling */
+.auth-link {
+    color: white !important;
+    text-decoration: none;
+    padding: 0.375rem 0.75rem !important;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    font-size: 0.9rem !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+}
+
+.auth-link i {
+    margin-right: 0.25rem !important;
+}
+
+.auth-link:hover {
+    color: #b2e254 !important;
+    transform: translateY(-1px);
+}
+
+.auth-link.register {
+    color: white !important;
+    padding: 0.375rem 0.875rem !important;
+}
+
+.auth-link.register:hover {
+
+    color: white !important;
+    box-shadow: 0 4px 12px rgba(139, 195, 74, 0.3);
+}
+
+/* Override navbar styles for auth links */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link.auth-link {
+    color: white !important;
+    text-shadow: none;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link.auth-link:hover {
+    color: #b2e254 !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link.auth-link.register {
+    color: white !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary .nav-link.auth-link.register:hover {
+    color: white !important;
+}
+
+/* When navbar is scrolled */
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .auth-link {
+    color: white !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .auth-link:hover {
+    color: white !important;
+}
+
+html body .navbar.navbar-expand-lg.navbar-dark.bg-primary.scrolled .auth-link.register {
+    background: #9ed649;
+    color: white !important;
+} 
+
+/* Custom 5-column layout for homestay cards */
+.col-5cols {
+    flex: 0 0 auto;
+    width: 20%; /* 20% width for 5 columns (100% / 5 = 20%) */
+}
+
+/* Responsive behavior for 5-column layout */
+@media (min-width: 1200px) {
+    .col-xl-5cols {
+        flex: 0 0 auto;
+        width: 20%; /* 5 cards per row on extra large screens */
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .col-lg-5cols {
+        flex: 0 0 auto;
+        width: 20%; /* 5 cards per row on large screens */
+    }
+}
+
+/* Fallback for smaller screens - keep existing responsive behavior */
+@media (max-width: 991.98px) {
+    .col-lg-5cols,
+    .col-xl-5cols {
+        flex: 0 0 auto;
+        width: 50%; /* 2 cards per row on medium screens (same as col-md-6) */
+    }
+}
+
+@media (max-width: 767.98px) {
+    .col-lg-5cols,
+    .col-xl-5cols {
+        flex: 0 0 auto;
+        width: 100%; /* 1 card per row on small screens */
+    }
+}
+
+/* Adjust existing homestay card styles for 5-column layout */ 
+
+.time-dropdown {
+  position: absolute;
+  z-index: 1000;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  padding: 12px;
+  min-width: 280px;
+  display: none;
+}
+.time-dropdown.show {
+  display: block;
+}
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.time-slot {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px 0;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s;
+}
+.time-slot:hover, .time-slot.active {
+  background: #b2e254;
+  color: #fff;
+  border-color: #8bc34a;
+} 
+
+.duration-dropdown {
+  position: absolute;
+  z-index: 1000;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  padding: 12px;
+  min-width: 200px;
+  display: none;
+}
+.duration-dropdown.show {
+  display: block;
+}
+.duration-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.duration-slot {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px 0;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s;
+}
+.duration-slot:hover, .duration-slot.active {
+  background: #b2e254;
+  color: #fff;
+  border-color: #8bc34a;
+} 
